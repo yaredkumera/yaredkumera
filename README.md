@@ -1,4 +1,4 @@
-hi# Hi, I'm Yared 👋
+# Hi, I'm Yared 👋
 
 Computer science student at **Haramaya University**, Ethiopia. I build the backend side of web apps: APIs, databases, payments, and admin tools, mostly with **Node.js, TypeScript, MongoDB and React**.
 
@@ -24,7 +24,6 @@ A delivery platform for university students. They order from the Harar and Dire 
 
 Open to junior backend / full-stack work, internships, and small freelance projects.
 
-- Upwork: [my profile]
-- (https://www.upwork.com/freelancers/~0191f91e607d8cfce6)
-- LinkedIn:https://www.linkedin.com/in/yared-kumera-72077144a/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3B22782z%2FSQ7ODt%2BoLJjsrUQ%3D%3D
+- Upwork: [my profile](https://www.upwork.com/freelancers/~0191f91e607d8cfce6)
+
 - Email: [kumerayared5@gmail.com](mailto:kumerayared5@gmail.com)
