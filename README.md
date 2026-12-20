@@ -8,7 +8,7 @@ A delivery platform for university students. They order from the Harar and Dire 
 
 - Automatic payment receipt verification for **Telebirr** and **CBE**, with a manual review fallback
 - Admin dashboard for products, payment review and orders, with **QR-code pickup**
-- Live: **[hu-delivery.vercel.app](https://hu-delivery.vercel.app)**
+- Live: **[hudelivery.com.et](https://www.hudelivery.com.et)**
 - Code: [backend](https://github.com/yaredkumera/haramaya-delivery-backend) · [frontend](https://github.com/yaredkumera/haramaya-delivery-frontend)
 
 ## Tools I use
